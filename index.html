@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ladja Steel</title>
+<meta name="description" content="Ladja Steel supplies steel, transforms it into products and delivers engineered steel systems for infrastructure and industry in Nigeria and Africa.">
+<link rel="icon" href="logo/ladja-mark-red-on-light.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, warm, specific. A capable company, not a hard-hat poster.
+   IDEA: steel moving from stock to a finished part to a structure.
+   PICTURE: documentary photography in soft rounded frames, plus a live-looking Qutlas order.
+   COLOUR and TYPE: Ladja red on navy and warm off-white. Barlow Semi Condensed headlines in sentence case, Barlow body.
+   LAYOUT: generous, rounded, layered. No labels above headlines, no subtitles beside them. */
+:root{color-scheme:light dark;
+--navy:#0c1e29;--navy2:#132a38;--navy3:#22394a;--red:#db0000;--off:#f4f4f2;
+--bg:light-dark(#f4f3ef,#0c1e29);--raised:light-dark(#ffffff,#132a38);--soft:light-dark(#eae8e2,#17303f);
+--ink:light-dark(#0c1e29,#f4f4f2);--muted:light-dark(#4f5c66,#a9b4bb);--line:light-dark(#dedbd3,#22394a);
+--redink:light-dark(#c40000,#ff6a5f);
+--h:"Barlow Semi Condensed","Arial Narrow",sans-serif;--s:"Barlow",Arial,sans-serif;--m:"IBM Plex Mono",ui-monospace,monospace;
+--r:22px;--r2:14px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--s);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 max(4vw,20px)}
+.band{padding:clamp(72px,9vw,128px) 0}
+.dark{background:var(--navy);color:var(--off);--ink:#f4f4f2;--muted:#a9b4bb;--line:#22394a;--raised:#132a38;--soft:#17303f;--redink:#ff6a5f;--bg:#0c1e29}
+h1,h2,h3{font-family:var(--h);margin:0;color:var(--ink);text-wrap:balance}
+h2{font-size:clamp(38px,5vw,64px);font-weight:600;line-height:1.02;letter-spacing:-.01em;max-width:20ch;margin-bottom:clamp(36px,4vw,56px)}
+h3{font-size:clamp(22px,2vw,27px);font-weight:600;line-height:1.1}
+p{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;font:600 16px/1 var(--s);text-decoration:none;border:1.5px solid transparent;border-radius:999px;cursor:pointer;transition:background .2s,color .2s,transform .2s}
+.btn:hover{transform:translateY(-1px)}
+.btn-p{background:var(--red);color:#fff}.btn-p:hover{background:#c00000}
+.btn-s{border-color:currentColor;color:var(--ink);background:transparent}.btn-s:hover{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+/* header */
+.top{position:sticky;top:12px;z-index:20;padding:0 max(2vw,12px)}
+.bar{max-width:1320px;margin:12px auto 0;display:flex;align-items:center;gap:28px;height:64px;padding:0 10px 0 24px;background:rgba(12,30,41,.92);backdrop-filter:blur(10px);border-radius:999px;color:var(--off);box-shadow:0 10px 30px rgba(12,30,41,.18)}
+.bar .logo img{height:26px;width:auto}
+.bar nav{display:flex;gap:26px;margin-left:auto;font-weight:500;font-size:15px}
+.bar nav a{text-decoration:none;color:#d6dde1}.bar nav a:hover{color:#fff}
+.bar .btn{min-height:46px;padding:0 22px;font-size:15px}
+.menu{display:none;margin-left:auto;background:none;border:1px solid #4a5862;color:var(--off);height:44px;padding:0 18px;font:600 15px var(--s);border-radius:999px}
+@media(max-width:980px){.bar nav{display:none;position:absolute;top:84px;left:max(2vw,12px);right:max(2vw,12px);background:var(--navy);flex-direction:column;gap:0;padding:12px 24px 20px;margin:0;border-radius:var(--r)}.bar nav a{padding:13px 0;border-bottom:1px solid var(--navy3)}.bar nav.open{display:flex}.menu{display:block}.bar .cta{display:none}}
+/* hero */
+.hero{margin-top:-76px;padding:0}
+.hero-in{position:relative;width:100%;margin:0;border-radius:0;overflow:hidden;background:var(--navy);color:var(--off);min-height:100vh;min-height:100svh;display:flex;align-items:flex-end}
+.hero-in>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:65% 50%}
+.hero-in::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(12,30,41,.35) 0%,rgba(12,30,41,.25) 35%,rgba(12,30,41,.92) 100%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:180px;padding-bottom:clamp(32px,4vw,56px)}
+.hero h1{font-size:clamp(52px,8.6vw,124px);font-weight:700;line-height:.92;letter-spacing:-.015em;color:#fff;max-width:11ch}
+.hero h1 em{font-style:normal;color:#ff2b1f}
+.hero-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:32px;align-items:end;margin-top:36px}
+.hero .lead{font-size:clamp(18px,1.5vw,21px);color:#dfe5e8;max-width:40ch}
+.paths{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.path{display:flex;flex-direction:column;gap:8px;padding:24px;border-radius:var(--r);text-decoration:none;background:rgba(244,244,242,.1);border:1px solid rgba(244,244,242,.18);backdrop-filter:blur(14px);transition:background .2s,transform .2s}
+.path:hover{background:rgba(244,244,242,.18);transform:translateY(-2px)}
+.path.main{background:var(--red);border-color:var(--red)}.path.main:hover{background:#c00000}
+.path b{font:600 24px/1.08 var(--h);color:#fff}
+.path span{font-size:15px;color:#e3e8ea;line-height:1.45}
+.path i{font-style:normal;margin-top:auto;padding-top:10px;display:flex;justify-content:flex-end}
+.path i svg{width:22px;height:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chips a{font-size:14px;text-decoration:none;color:#e3e8ea;padding:8px 14px;border-radius:999px;background:rgba(244,244,242,.08);border:1px solid rgba(244,244,242,.16)}
+.chips a:hover{background:rgba(244,244,242,.18)}
+/* promise */
+.promise{padding:clamp(72px,9vw,120px) 0 0}
+.promise p{font:600 clamp(32px,4.4vw,58px)/1.06 var(--h);letter-spacing:-.01em;max-width:24ch;text-wrap:balance}
+.promise p span{color:var(--muted)}
+/* capabilities bento */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:18px}
+.cap{position:relative;border-radius:var(--r);overflow:hidden;background:var(--navy);color:#fff;min-height:420px;display:flex;align-items:flex-end;isolation:isolate}
+.cap>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .6s}
+.cap:hover>img{transform:scale(1.04)}
+.cap::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(12,30,41,0) 30%,rgba(12,30,41,.88) 100%)}
+.cap .b{padding:28px;display:flex;flex-direction:column;gap:10px}
+.cap h3{color:#fff;font-size:clamp(24px,2.2vw,30px)}
+.cap p{color:#dbe2e6;font-size:16px;max-width:46ch}
+.c1{grid-column:span 7}.c2{grid-column:span 5}.c3{grid-column:span 5}.c4{grid-column:span 7}
+.c5{grid-column:span 12;min-height:360px}
+.c5 .b{max-width:640px}
+.tagrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tagrow span{font-size:13px;padding:4px 11px;border-radius:999px;background:rgba(255,255,255,.14);color:#eef2f4}
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:x}
+.fl{background:var(--raised);border-radius:var(--r);padding:28px;display:flex;flex-direction:column;gap:12px;position:relative}
+.fl .ic{width:64px;height:64px;border-radius:18px;background:var(--soft);display:grid;place-items:center;margin-bottom:8px}
+.fl svg{width:36px;height:36px}
+.fl p{color:var(--muted);font-size:16px}
+.fl:not(:last-child)::after{content:"";position:absolute;right:-14px;top:58px;width:10px;height:10px;border-top:2px solid var(--red);border-right:2px solid var(--red);transform:rotate(45deg);z-index:1}
+.points{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.points div{border-radius:var(--r);padding:26px 28px;border:1px solid var(--line)}
+.points b{display:block;font:600 21px/1.15 var(--h);margin-bottom:8px}
+.points p{color:var(--muted);font-size:16px}
+/* products */
+.cat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.cat div{background:var(--raised);border-radius:var(--r2);padding:24px 24px 26px;transition:transform .2s,box-shadow .2s}
+.cat div:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(12,30,41,.08)}
+.cat h3{font-size:22px;margin-bottom:8px}
+.cat p{color:var(--muted);font-size:15px}
+.note{margin-top:24px;font-size:16px;color:var(--muted);max-width:70ch}
+.note a{color:var(--redink);font-weight:600}
+/* markets */
+.seg{display:inline-flex;flex-wrap:wrap;gap:4px;padding:5px;border-radius:999px;background:var(--soft);margin-bottom:32px}
+.seg button{font:600 15px/1 var(--s);min-height:44px;padding:0 20px;border:0;border-radius:999px;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-selected=true]{background:var(--raised);box-shadow:0 2px 10px rgba(12,30,41,.12)}
+.panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:stretch}
+.panel[hidden]{display:none}
+.panel img{width:100%;height:100%;min-height:380px;object-fit:cover;border-radius:var(--r)}
+.panel .card{background:var(--raised);border-radius:var(--r);padding:clamp(24px,3vw,40px)}
+.panel h3{font-size:clamp(26px,2.6vw,34px);margin-bottom:12px}
+.panel .intro{color:var(--muted);margin-bottom:22px}
+.list{list-style:none;margin:0;padding:0}
+.list li{display:grid;grid-template-columns:170px 1fr;gap:16px;padding:13px 0;border-top:1px solid var(--line);font-size:16px}
+.list li b{font-weight:600}
+.list li span{color:var(--muted)}
+.honest{margin-top:20px;padding:16px 18px;border-radius:var(--r2);background:var(--soft);font-size:15px;color:var(--muted)}
+/* quality */
+.q2{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px}
+.q2>div{background:var(--raised);border-radius:var(--r);padding:clamp(24px,3vw,40px)}
+.stds{display:flex;flex-wrap:wrap;gap:10px}
+.stds span{display:inline-flex;flex-direction:column;padding:12px 16px;border-radius:var(--r2);background:var(--soft);font-size:14px;color:var(--muted)}
+.stds b{font:500 15px var(--m);color:var(--ink)}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start}
+.checks svg{flex:none;width:22px;height:22px;margin-top:3px}
+.q2 .note{margin-top:22px;font-size:15px}
+/* customers */
+.who{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.who div{border-radius:var(--r);padding:28px;background:var(--raised)}
+.who h3{margin-bottom:8px}
+.who p{color:var(--muted);font-size:16px}
+/* faq */
+.faq{display:grid;gap:10px;max-width:900px}
+.faq details{background:var(--raised);border-radius:var(--r2)}
+.faq summary{cursor:pointer;list-style:none;padding:22px 64px 22px 26px;font:600 21px/1.2 var(--h);position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"";position:absolute;right:26px;top:50%;width:10px;height:10px;border-right:2px solid var(--redink);border-bottom:2px solid var(--redink);transform:translateY(-70%) rotate(45deg);transition:transform .2s}
+.faq details[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.faq details p{padding:0 26px 24px;color:var(--muted);max-width:70ch}
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr);gap:clamp(32px,5vw,72px)}
+.ct h2{margin-bottom:28px}
+.cl{list-style:none;margin:0;padding:0;display:grid;gap:14px;font-size:19px;color:var(--muted)}
+.cl a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:1.5px solid var(--red)}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--raised);border-radius:28px;padding:clamp(22px,3vw,36px)}
+label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600}
+label.f{grid-column:1/-1}
+input,select,textarea{font:16px var(--s);color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:120px;resize:vertical}
+form .btn{grid-column:1/-1;justify-self:start}
+.ok{grid-column:1/-1;background:var(--soft);border-radius:12px;padding:14px 16px;font-size:15px}
+/* footer */
+footer{padding:0 max(2vw,12px) max(2vw,12px)}
+.foot{max-width:1400px;margin:0 auto;background:var(--navy);color:#a9b4bb;border-radius:36px;padding:56px 0 28px;font-size:15px}
+.foot .g{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:40px}
+.foot img{height:28px;width:auto;margin-bottom:18px}
+.foot h4{font:600 17px var(--h);color:#fff;margin:0 0 12px}
+.foot ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.foot a{text-decoration:none}.foot a:hover{color:#fff}
+.foot .base{margin-top:48px;padding-top:22px;border-top:1px solid var(--navy3);display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;font-size:14px}
+/* responsive */
+@media(max-width:1040px){.hero-row{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.fl:nth-child(2)::after{display:none}.foot .g{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.c1,.c2,.c3,.c4{grid-column:span 12;min-height:340px}.panel,.q2,.ct{grid-template-columns:minmax(0,1fr)}.panel img{min-height:260px;height:auto;aspect-ratio:16/10}.cat,.who{grid-template-columns:repeat(2,minmax(0,1fr))}.points{grid-template-columns:1fr}}
+@media(max-width:600px){.paths{grid-template-columns:1fr}.flow,.cat,.who{grid-template-columns:1fr}.fl::after{display:none}.list li{grid-template-columns:1fr;gap:2px}form{grid-template-columns:1fr}.foot .g{grid-template-columns:1fr}.seg{border-radius:20px}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="Ladja Steel home"><img src="logo/ladja-lockup-red-on-navy.svg" alt="Ladja"></a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#what-we-do">What we do</a>
+      <a href="#products">Products</a>
+      <a href="#markets">Markets</a>
+      <a href="https://qutlas.com">Qutlas</a>
+      <a href="#quality">Quality</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn btn-p cta" href="#contact">Request a quote</a>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="hero-in">
+    <img src="img/hero-warehouse.jpg" alt="Steel coils and plate stacked in a warehouse under an overhead crane">
+    <div class="wrap">
+      <h1>Steel. Industry. <em>Infrastructure.</em></h1>
+      <div class="hero-row">
+        <p class="lead">We supply steel, transform it into products and deliver engineered steel systems for infrastructure and industry across Nigeria and Africa.</p>
+        <div class="paths">
+          <a class="path main" href="#contact"><b>I need steel</b><span>Rebar, plate, sheet, pipe, sections, stainless, fasteners and tools.</span><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+          <a class="path" href="https://qutlas.com"><b>I need steel to become something</b><span>Cut, bent, drilled or fabricated to your drawing.</span><i><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+        </div>
+      </div>
+      <div class="chips" aria-label="Popular products">
+        <a href="#products">Reinforcement bars</a><a href="#products">Plates and sheets</a><a href="#products">Pipes and tubes</a><a href="#products">Structural sections</a><a href="#products">Stainless steel</a><a href="#products">Fasteners and welding</a><a href="#products">Enclosures and cabinets</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="promise">
+  <div class="wrap">
+    <p>When you need steel, you come to Ladja. <span>When you need steel to become something, you come to Ladja.</span></p>
+  </div>
+</section>
+
+<section class="band" id="what-we-do">
+  <div class="wrap">
+    <h2>One company, from a single bar to a full structure</h2>
+    <div class="bento">
+      <article class="cap c1">
+        <img src="img/supply-stockyard.jpg" alt="Bundles of reinforcement bar and steel sections in a stockyard at sunset">
+        <div class="b"><h3>Steel Supply and Distribution</h3><p>Commercial steel, industrial materials, tools and hardware, sourced, stocked and delivered.</p>
+          <div class="tagrow"><span>Rebar</span><span>Plate and sheet</span><span>Pipes</span><span>Sections</span><span>Stainless</span><span>Fasteners</span></div></div>
+      </article>
+      <article class="cap c2">
+        <img src="img/processing-plasma.jpg" alt="CNC plasma table cutting a steel plate">
+        <div class="b"><h3>Steel Processing and Transformation</h3><p>Cutting, bending, profiling and drilling to your drawing, ordered through <a href="https://qutlas.com" style="color:#fff;font-weight:600">Qutlas</a>.</p></div>
+      </article>
+      <article class="cap c3">
+        <img src="img/manufacturing-enclosures.jpg" alt="Fabricated steel cabinets in a manufacturing hall">
+        <div class="b"><h3>Industrial Fabrication and Manufacturing</h3><p>Enclosures, cabinets, racks, platforms, tanks, conveyors and structural frames.</p></div>
+      </article>
+      <article class="cap c4">
+        <img src="img/power-substation.jpg" alt="Steel lattice gantries of an electrical substation at dusk">
+        <div class="b"><h3>Infrastructure Products and Systems</h3><p>Engineered steel for ports, railways, power, oil and gas, construction, logistics and utilities.</p>
+          <div class="tagrow"><span>Pipe racks</span><span>Gantries</span><span>Station canopies</span><span>Solar mounting</span><span>Shelters</span></div></div>
+      </article>
+      <article class="cap c5">
+        <img src="img/development-aerial.jpg" alt="Aerial view of a steel service centre near Abuja">
+        <div class="b"><h3>Industrial Development</h3><p>Processing centres, manufacturing capacity, steel production partnerships, rolling mills and industrial clusters.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="how">
+  <div class="wrap">
+    <h2>From stock to structure, under one roof</h2>
+    <div class="flow">
+      <div class="fl"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="25" width="30" height="5" rx="2" fill="#f4f4f2"/><rect x="8" y="18" width="24" height="5" rx="2" fill="#f4f4f2"/><rect x="11" y="11" width="18" height="5" rx="2" fill="#db0000"/></svg></div><h3>Steel</h3><p>Bars, plates, sheets, pipes and sections in stock or sourced to order.</p></div>
+      <div class="fl"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="5" y="10" width="30" height="20" rx="4" fill="#f4f4f2"/><circle cx="26" cy="20" r="4" fill="#17303f"/><rect x="10" y="16" width="8" height="8" rx="2" fill="#17303f"/><path d="M20 3v8" stroke="#db0000" stroke-width="3" stroke-linecap="round"/></svg></div><h3>Processed</h3><p>Cut, bent, drilled and profiled to your dimensions.</p></div>
+      <div class="fl"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="9" y="5" width="22" height="30" rx="4" fill="#f4f4f2"/><rect x="13" y="10" width="14" height="3" rx="1.5" fill="#17303f"/><rect x="13" y="16" width="14" height="3" rx="1.5" fill="#17303f"/><circle cx="25" cy="27" r="2.5" fill="#db0000"/></svg></div><h3>Products</h3><p>Enclosures, racks, platforms, tanks and frames, built and finished.</p></div>
+      <div class="fl"><div class="ic"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M9 35V9M31 35V9M6 12h28M9 12l11 9 11-9M14 35l6-14 6 14" stroke="#f4f4f2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="6" r="3" fill="#db0000"/></svg></div><h3>Systems</h3><p>Engineered packages for ports, railways, power and industry.</p></div>
+    </div>
+    <div class="points">
+      <div><b>Buy only what you need</b><p>One length or one truckload. Buying steel never means buying fabrication.</p></div>
+      <div><b>One point of responsibility</b><p>Procure a complete engineered package without sourcing every raw material yourself.</p></div>
+      <div><b>Traceable from mill to site</b><p>Certificates, drawings and inspection records follow the steel through every stage.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="products">
+  <div class="wrap">
+    <h2>Steel for every stage of the job</h2>
+    <div class="cat">
+      <div><h3>Commercial steel</h3><p>Rebar, sheets, plates, coils, pipes, sections and bars.</p></div>
+      <div><h3>Fabrication materials</h3><p>Fasteners, welding materials, fittings and consumables.</p></div>
+      <div><h3>Processed steel</h3><p>Cut plates, bent sheets, profiled sections and prepared bars.</p></div>
+      <div><h3>Building systems</h3><p>Frames, trusses, roofing supports and mezzanines.</p></div>
+      <div><h3>Industrial products</h3><p>Cabinets, racks, platforms, tanks and conveyors.</p></div>
+      <div><h3>Electrical products</h3><p>Enclosures, cable trays, brackets and mounting structures.</p></div>
+      <div><h3>Infrastructure products</h3><p>Gantries, towers, bridge components and station structures.</p></div>
+      <div><h3>Energy products</h3><p>Solar mounting, battery enclosures, pipe skids and equipment supports.</p></div>
+      <div><h3>Specialised materials</h3><p>Stainless, high-strength and corrosion-resistant steels and selected alloys.</p></div>
+    </div>
+    <p class="note">Need a grade or size that is not listed? <a href="#contact">Send the specification</a> and we will confirm availability and lead time with your quote.</p>
+  </div>
+</section>
+
+<section class="band" id="markets" style="padding-top:0">
+  <div class="wrap">
+    <h2>Built for the infrastructure that runs economies</h2>
+    <div class="seg" role="tablist" aria-label="Infrastructure markets">
+      <button role="tab" id="t-power" aria-controls="p-power" aria-selected="true">Power</button>
+      <button role="tab" id="t-ports" aria-controls="p-ports" aria-selected="false" tabindex="-1">Ports</button>
+      <button role="tab" id="t-rail" aria-controls="p-rail" aria-selected="false" tabindex="-1">Railways</button>
+      <button role="tab" id="t-ind" aria-controls="p-ind" aria-selected="false" tabindex="-1">Energy and industry</button>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-power" aria-labelledby="t-power">
+      <img src="img/power-substation.jpg" alt="Substation steel structures at dusk">
+      <div class="card"><h3>Power generation, transmission and distribution</h3>
+        <p class="intro">Standard product families for substations, distributed generation, solar, battery systems and distribution networks.</p>
+        <ul class="list">
+          <li><b>Generation plants</b><span>Structural steel, equipment frames, platforms, pipe supports</span></li>
+          <li><b>Substations</b><span>Gantries, busbar supports, equipment structures, cable systems</span></li>
+          <li><b>Distribution</b><span>Steel poles, brackets, mounting systems, enclosures</span></li>
+          <li><b>Renewables</b><span>Solar mounting structures and support components</span></li>
+          <li><b>Energy storage</b><span>Battery enclosures, container frames, cabinets</span></li>
+          <li><b>Control</b><span>Electrical cabinets, metering enclosures, shelters</span></li>
+        </ul>
+        <p class="honest">Transmission towers, pressure equipment and electrical assemblies are offered once engineering design, testing and certification are complete for that product or project.</p>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-ports" aria-labelledby="t-ports" hidden>
+      <img src="img/ports-conveyor.jpg" alt="Steel conveyor gallery and transfer tower at a bulk port">
+      <div class="card"><h3>Ports and maritime</h3>
+        <p class="intro">Steel for cargo handling, storage, access, utilities, maintenance and terminal buildings.</p>
+        <ul class="list">
+          <li><b>Cargo handling</b><span>Conveyor structures, transfer towers, hoppers, chutes</span></li>
+          <li><b>Terminal structures</b><span>Platforms, access bridges, walkways</span></li>
+          <li><b>Storage</b><span>Tanks, silos, warehouses, support structures</span></li>
+          <li><b>Utilities</b><span>Pipe racks, cable trays, equipment supports</span></li>
+          <li><b>Maintenance</b><span>Replacement components, structural repairs</span></li>
+          <li><b>Port buildings</b><span>Steel frames, roofing systems, enclosures</span></li>
+        </ul>
+        <p class="honest">Ship-to-shore cranes and specialist marine machinery come from established OEMs or qualified partners. We focus on fabrication, structures and support systems.</p>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-rail" aria-labelledby="t-rail" hidden>
+      <img src="img/rail-station.jpg" alt="Railway station platform under a steel truss canopy">
+      <div class="card"><h3>Railways and mass transit</h3>
+        <p class="intro">Steel across the permanent way, stations, depots, signalling and electrification.</p>
+        <ul class="list">
+          <li><b>Track</b><span>Rails, fasteners, clips and plates through qualified sourcing</span></li>
+          <li><b>Bridges</b><span>Girders, trusses, fabricated bridge components</span></li>
+          <li><b>Stations</b><span>Canopies, roofing, platforms, walkways, frames</span></li>
+          <li><b>Electrification</b><span>Masts, gantries, brackets, equipment supports</span></li>
+          <li><b>Signalling</b><span>Signal posts, cabinets, enclosures, frames</span></li>
+          <li><b>Depots</b><span>Workshop structures, maintenance platforms, storage</span></li>
+        </ul>
+        <p class="honest">Certified rail sections are supplied through qualified mills. We fabricate the structures, supports and enclosures ourselves.</p>
+      </div>
+    </div>
+
+    <div class="panel" role="tabpanel" id="p-ind" aria-labelledby="t-ind" hidden>
+      <img src="img/fabrication-welder.jpg" alt="Welder working on a structural steel frame">
+      <div class="card"><h3>Energy, construction and utilities</h3>
+        <p class="intro">The same fabrication capability serves oil and gas, bridges, buildings, logistics and water.</p>
+        <ul class="list">
+          <li><b>Oil, gas and energy</b><span>Pipe supports, skids, platforms, cable trays, tanks</span></li>
+          <li><b>Bridges and civil</b><span>Girders, trusses, guardrails, access systems</span></li>
+          <li><b>Industrial buildings</b><span>Portal frames, roof trusses, purlins, mezzanines</span></li>
+          <li><b>Water and utilities</b><span>Tanks, pipe supports, walkways, plant structures</span></li>
+          <li><b>Logistics</b><span>Warehouses, racking, loading structures</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="quality">
+  <div class="wrap">
+    <h2>Steel you can specify with confidence</h2>
+    <div class="q2">
+      <div>
+        <h3 style="margin-bottom:18px">Standards we build our system around</h3>
+        <div class="stds">
+          <span><b>ISO 9001</b>Quality</span><span><b>ISO 14001</b>Environment</span><span><b>ISO 45001</b>Health and safety</span>
+          <span><b>ISO 3834</b>Fusion welding</span><span><b>ISO 9606</b>Welder qualification</span><span><b>EN 1090</b>Steel structures</span>
+          <span><b>AWS D1.1</b>Structural welding</span><span><b>ASTM</b>Material specs</span><span><b>IEC</b>Electrical equipment</span>
+        </div>
+        <p class="note">Not every standard applies to every product. Certification status for each product is confirmed on every quotation.</p>
+      </div>
+      <div>
+        <h3 style="margin-bottom:18px">On every order</h3>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#db0000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Material certificates and traceability</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#db0000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Welding procedures and records</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#db0000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Dimensional and non-destructive testing</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#db0000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Coating and corrosion protection checks</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#db0000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Factory and site acceptance</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="#db0000" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>Document control and revision management</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="customers">
+  <div class="wrap">
+    <h2>The same straight answer, whatever the order</h2>
+    <div class="who">
+      <div><h3>Artisans and fabricators</h3><p>Stock, consumables and cut-to-size material without owning the machine.</p></div>
+      <div><h3>Contractors and builders</h3><p>Rebar, structural steel and fabricated frames delivered to site and schedule.</p></div>
+      <div><h3>Manufacturers</h3><p>Contract fabrication, components and steady material supply.</p></div>
+      <div><h3>Infrastructure developers</h3><p>Engineered steel packages for ports, rail, logistics and industrial facilities.</p></div>
+      <div><h3>Utilities and energy</h3><p>Power infrastructure components, enclosures and support structures.</p></div>
+      <div><h3>Government and agencies</h3><p>Dependable local supply and fabrication for public works.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0" id="faq">
+  <div class="wrap">
+    <h2>Common questions</h2>
+    <div class="faq">
+      <details><summary>Do you sell small quantities?</summary><p>Yes. You can buy a single length of bar or a single sheet, with no contract or minimum order.</p></details>
+      <details><summary>Can you cut steel to my sizes?</summary><p>Yes. Send dimensions or a drawing and we will cut, bend, drill or profile the material before it leaves us. For repeat or complex parts, order through <a href="https://qutlas.com">qutlas.com</a>.</p></details>
+      <details><summary>Do you deliver to site?</summary><p>Yes. Tell us the location when you request a quote and we will price delivery with the material.</p></details>
+      <details><summary>Do you supply material certificates?</summary><p>Material certificates and traceability are part of our quality system. Tell us the documents your project requires and we will confirm them on the quotation.</p></details>
+      <details><summary>Are you a contractor or a supplier?</summary><p>We supply, process, fabricate and manufacture steel products and systems. We work with EPC contractors, developers and utilities rather than acting as one.</p></details>
+      <details><summary>How is Qutlas related to Ladja Steel?</summary><p>Qutlas is Ladja Steel's own digital fabrication platform, where you specify, price and order processed and fabricated parts online at <a href="https://qutlas.com">qutlas.com</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="contact">
+  <div class="wrap ct">
+    <div>
+      <h2>Tell us what you are building</h2>
+      <ul class="cl">
+        <li>Quotes at <a href="mailto:sales@ladjasteel.com">sales@ladjasteel.com</a></li>
+        <li>Everything else at <a href="mailto:hello@ladjasteel.com">hello@ladjasteel.com</a></li>
+        <li>Visit us at Idu Industrial Area, Abuja</li>
+      </ul>
+    </div>
+    <form id="quote" novalidate>
+      <label>Name<input name="name" autocomplete="name" required></label>
+      <label>Company<input name="company" autocomplete="organization"></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+      <label class="f">I need
+        <select name="need">
+          <option>Steel supply</option>
+          <option>Cutting and processing</option>
+          <option>Fabrication or manufacturing</option>
+          <option>Infrastructure products</option>
+          <option>Partnership or investment</option>
+        </select></label>
+      <label class="f">Details<textarea name="msg" placeholder="Products, grades, sizes, quantities, delivery location and timing"></textarea></label>
+      <label class="f">Drawing or material list<input name="file" type="file" accept=".pdf,.dxf,.dwg,.xlsx,.csv,.jpg,.png"></label>
+      <button class="btn btn-p" type="submit">Send request</button>
+      <div class="ok" id="ok" hidden></div>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="foot">
+    <div class="wrap">
+      <div class="g">
+        <div><img src="logo/ladja-lockup-red-on-navy.svg" alt="Ladja"><p>Ladja Steel Limited supplies, processes and fabricates steel for infrastructure and industry.</p></div>
+        <div><h4>What we do</h4><ul><li><a href="#what-we-do">Steel Supply and Distribution</a></li><li><a href="#what-we-do">Steel Processing and Transformation</a></li><li><a href="#what-we-do">Industrial Fabrication and Manufacturing</a></li><li><a href="#what-we-do">Infrastructure Products and Systems</a></li><li><a href="#what-we-do">Industrial Development</a></li></ul></div>
+        <div><h4>Markets</h4><ul><li><a href="#markets">Power</a></li><li><a href="#markets">Ports</a></li><li><a href="#markets">Railways</a></li><li><a href="#markets">Energy and industry</a></li></ul></div>
+        <div><h4>Company</h4><ul><li><a href="https://qutlas.com">Qutlas</a></li><li><a href="#quality">Quality</a></li><li><a href="#faq">Questions</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      </div>
+      <div class="base"><span>&copy; 2026 Ladja Steel Limited, Abuja, Nigeria</span><span>ladjasteel.com</span></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const menu=document.querySelector('.menu'),nav=document.getElementById('nav');
+  menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',o)});
+  nav.addEventListener('click',e=>{if(e.target.tagName==='A'){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+
+  const tabs=[...document.querySelectorAll('[role=tab]')];
+  const show=t=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})};
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>show(t));
+    t.addEventListener('keydown',e=>{let j=null;if(e.key==='ArrowRight')j=(i+1)%tabs.length;if(e.key==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;if(j!==null){e.preventDefault();show(tabs[j]);tabs[j].focus()}});
+  });
+  const map={'Power':'t-power','Ports':'t-ports','Railways':'t-rail','Energy and industry':'t-ind'};
+  document.querySelectorAll('a[href="#markets"]').forEach(a=>{const id=map[a.textContent.trim()];if(id)a.addEventListener('click',()=>show(document.getElementById(id)))});
+
+  const f=document.getElementById('quote'),ok=document.getElementById('ok');
+  f.addEventListener('submit',e=>{
+    e.preventDefault();
+    const d=new FormData(f);
+    ok.hidden=false;
+    if(!d.get('name')||!/^\S+@\S+\.\S+$/.test(d.get('email')||'')){ok.textContent='Please add your name and a valid email address.';return}
+    ok.textContent='Thank you, '+d.get('name')+'. This form is not connected to a mailbox yet, so nothing has been sent. Please email sales@ladjasteel.com.';
+  });
+}
+</script>
+</body>
+</html>
