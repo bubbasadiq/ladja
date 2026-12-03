@@ -19,6 +19,6 @@ Published with GitHub Pages from the `main` branch, root folder.
 ## Still to do
 
 - Connect the quote form to a form handler (it currently shows a message and sends nothing)
-- Point ladjasteel.com at GitHub Pages and add a `CNAME` file
+- Point ladjasteel.com DNS at GitHub Pages (custom domain www.ladjasteel.com is set)
 - Confirm sales@ and hello@ladjasteel.com mailboxes
 - Replace the launch photography with commissioned photos of Ladja's own work
